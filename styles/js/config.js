@@ -1,9 +1,9 @@
 /* ==================================================================== */
-/* Charadex
+/* Jellomorphs
 =======================================================================  /
 
-  The charadex namespace. You can use it if you like, but this should
-  prevent charadex from messing with any other imported code.
+  The jellomorphs namespace. You can use it if you like, but this should
+  prevent jellomorphs from messing with any other imported code.
     
 ======================================================================= */
 let charadex = {};
@@ -12,12 +12,12 @@ let charadex = {};
 /* Site
 /* If you don't want to hard code your site information, you
 /* can fill this out instead
-/* Any preview links will still show Charadex's information
+/* Any preview links will still show Jellomorphs's information
 /* ==================================================================== */
 charadex.site = {
   title: "Jellomorphs",
   url: "https://www.jellomorphs.com/",
-  description: `A Site for Jellomorphs' lore and designs. This site is a work in progress and will be updated as the lore and designs are developed.`
+  description: `Site for Jellomorphs' lore and designs. This site is a work in progress and will be updated as the lore and designs are developed.`,
 }
 
 /* ==================================================================== */
@@ -26,7 +26,7 @@ charadex.site = {
 /* ==================================================================== */
 charadex.sheet = {
 
-  id: "1GwgfLizD3HQCieGia6di-TfU4E3EipT9Jb0BDZQwNak",
+  id: "1xmLfTvfDv1bezo9qvtbpQeThrQPGLQWBLtvjY2_hjog",
 
   pages: {
     masterlist:    "masterlist",
@@ -47,7 +47,7 @@ charadex.sheet = {
     rarity: ['All', 'Common', 'Uncommon', 'Rare', 'Very Rare', 'Legendary'],
     species: ['All', 'Dog', 'Cat', 'Bunny'],
     itemTypes: ['All', 'Currency', 'MYO Slot', 'Pet', 'Trait', 'Misc'],
-    traitTypes: ['All', 'Ears', 'Eyes', 'Body', 'Limbs', 'Tails', 'Misc', 'Mutations']
+    traitTypes: ['All', 'Ears', 'Eyes', 'Cheek', 'Limbs', 'Tails', 'Misc', 'Mutations']
 
   }
 
