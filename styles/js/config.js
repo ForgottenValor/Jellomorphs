@@ -16,7 +16,7 @@ let charadex = {};
 /* ==================================================================== */
 charadex.site = {
   title: "Jellomorphs",
-  url: "https://www.jellomorphs.com/",
+  url: "https://forgottenvalor.github.io/Jellomorphs/",
   description: `Site for Jellomorphs' lore and designs. This site is a work in progress and will be updated as the lore and designs are developed.`,
 }
 
